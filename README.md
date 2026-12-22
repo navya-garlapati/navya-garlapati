@@ -32,8 +32,6 @@ An end-to-end portfolio project using SQL Server, Advanced Excel and Power BI to
 - **Email:** navya.dataanalytics@gmail.com
 - **Location:** Visakhapatnam, Andhra Pradesh, India
 
- Interested in Data Analytics, Business Intelligence and Reporting opportunities.
 
----
 
 *Interested in Data Analytics, Business Intelligence and Reporting opportunities.*
